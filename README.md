@@ -16,7 +16,7 @@ I'm deeply interested in results and less interested in the exact tools/technolo
 - [The Perfect Proxy: The Power of Limits](https://blog.xargs.io/post/2026-05-10-the-perfect-proxy-the-power-of-limits/) (6 months ago)
 - [TiDB Resource Controls: 2 years into Best Practices](https://blog.xargs.io/post/2026-03-12-tidb-resource-controls-2-years-into-best-practices/) (8 months ago)
 - [Field Reference Paths as Transactional Extensions](https://blog.xargs.io/post/2026-03-07-field-reference-paths-as-transactional-extensions/) (8 months ago)
-- [Surviving Database Migrations: Ambitious and a little crazy](https://blog.xargs.io/post/2026-03-05-surviving-database-migrations-ambitious-and-a-little-crazy/) (8 months ago)
+- [Surviving Database Migrations: Ambitious and a little crazy](https://blog.xargs.io/post/2026-03-05-surviving-database-migrations-ambitious-and-a-little-crazy/) (9 months ago)
 - [Incremental Technical Automation](https://blog.xargs.io/post/2024-12-02-incremental-technical-automation/) (2 years ago)
 - [2024: The Rise of S3-Backed OLTP Databases](https://blog.xargs.io/post/2024-11-30-2024-predictions-for-databases-oltp/) (2 years ago)
 - [Database Best Practices](https://blog.xargs.io/post/2024-10-24-database-reliability-and-best-practices/) (2 years ago)
@@ -24,8 +24,8 @@ I'm deeply interested in results and less interested in the exact tools/technolo
 
 #### 👷 What I'm currently working on
 
-- [zph/dotfiles](https://github.com/zph/dotfiles) - My dotfiles (2 days ago)
-- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (3 days ago)
+- [zph/dotfiles](https://github.com/zph/dotfiles) - My dotfiles (3 days ago)
+- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (4 days ago)
 - [zph/mup](https://github.com/zph/mup) -  (1 week ago)
 
 #### 🌱 My latest projects
@@ -84,7 +84,7 @@ I'm very fortunate to be happily employed with a few standing offers but if you 
 
 #### 🔨 My recent Pull Requests
 
-- [Harden the Bun kernel and run Deno runbooks on it](https://github.com/zph/cdp-kernel/pull/1) on [zph/cdp-kernel](https://github.com/zph/cdp-kernel) (1 day ago)
+- [Harden the Bun kernel and run Deno runbooks on it](https://github.com/zph/cdp-kernel/pull/1) on [zph/cdp-kernel](https://github.com/zph/cdp-kernel) (2 days ago)
 - [Integrate supplemental Orca AIS, timestamps, routes, and metrics](https://github.com/zph/signalk-orca-core/pull/1) on [zph/signalk-orca-core](https://github.com/zph/signalk-orca-core) (3 months ago)
 - [Update VERSION to 3.0.62016](https://github.com/zph/terraform-provider-mysql/pull/38) on [zph/terraform-provider-mysql](https://github.com/zph/terraform-provider-mysql) (3 months ago)
 
@@ -96,9 +96,9 @@ I'm very fortunate to be happily employed with a few standing offers but if you 
 
 #### ⭐ Recent Stars
 
-- [tlockney/cdp-kernel](https://github.com/tlockney/cdp-kernel) - A Jupyter kernel for TypeScript and JavaScript, extracted from Deno, that runs notebooks on several JavaScript runtimes. (1 day ago)
-- [idsaymichelle/LimitLookUp](https://github.com/idsaymichelle/LimitLookUp) - Claude Code &amp; Codex usage limits on iPhone, Apple Watch, Mac and Android. Open source, no server, you build it yourself. (2 days ago)
-- [Genymobile/gnirehtet](https://github.com/Genymobile/gnirehtet) - Gnirehtet provides reverse tethering for Android (2 days ago)
+- [tlockney/cdp-kernel](https://github.com/tlockney/cdp-kernel) - A Jupyter kernel for TypeScript and JavaScript, extracted from Deno, that runs notebooks on several JavaScript runtimes. (2 days ago)
+- [idsaymichelle/LimitLookUp](https://github.com/idsaymichelle/LimitLookUp) - Claude Code &amp; Codex usage limits on iPhone, Apple Watch, Mac and Android. Open source, no server, you build it yourself. (3 days ago)
+- [Genymobile/gnirehtet](https://github.com/Genymobile/gnirehtet) - Gnirehtet provides reverse tethering for Android (3 days ago)
 
 #### 📫 How to reach me
 
