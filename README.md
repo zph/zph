@@ -24,9 +24,9 @@ I'm deeply interested in results and less interested in the exact tools/technolo
 
 #### 👷 What I'm currently working on
 
-- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (2 days ago)
-- [zph/dotfiles](https://github.com/zph/dotfiles) - My dotfiles (5 days ago)
-- [zph/mup](https://github.com/zph/mup) -  (1 week ago)
+- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (3 days ago)
+- [zph/dotfiles](https://github.com/zph/dotfiles) - My dotfiles (6 days ago)
+- [zph/mup](https://github.com/zph/mup) -  (2 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -84,7 +84,7 @@ I'm very fortunate to be happily employed with a few standing offers but if you 
 
 #### 🔨 My recent Pull Requests
 
-- [Harden the Bun kernel and run Deno runbooks on it](https://github.com/zph/cdp-kernel/pull/1) on [zph/cdp-kernel](https://github.com/zph/cdp-kernel) (6 days ago)
+- [Harden the Bun kernel and run Deno runbooks on it](https://github.com/zph/cdp-kernel/pull/1) on [zph/cdp-kernel](https://github.com/zph/cdp-kernel) (1 week ago)
 - [Integrate supplemental Orca AIS, timestamps, routes, and metrics](https://github.com/zph/signalk-orca-core/pull/1) on [zph/signalk-orca-core](https://github.com/zph/signalk-orca-core) (3 months ago)
 - [Update VERSION to 3.0.62016](https://github.com/zph/terraform-provider-mysql/pull/38) on [zph/terraform-provider-mysql](https://github.com/zph/terraform-provider-mysql) (3 months ago)
 
@@ -96,8 +96,8 @@ I'm very fortunate to be happily employed with a few standing offers but if you 
 
 #### ⭐ Recent Stars
 
-- [sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000](https://github.com/sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000) - DeepSeek V4.1 Flash on 4x RTX PRO 6000 Blackwell: native weights, DSpark, vision, NVMe or locked RAM Engram offload. (today)
-- [tlockney/cdp-kernel](https://github.com/tlockney/cdp-kernel) - A Jupyter kernel for TypeScript and JavaScript, extracted from Deno, that runs notebooks on several JavaScript runtimes. (6 days ago)
+- [sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000](https://github.com/sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000) - DeepSeek V4.1 Flash on 4x RTX PRO 6000 Blackwell: native weights, DSpark, vision, NVMe or locked RAM Engram offload. (1 day ago)
+- [tlockney/cdp-kernel](https://github.com/tlockney/cdp-kernel) - A Jupyter kernel for TypeScript and JavaScript, extracted from Deno, that runs notebooks on several JavaScript runtimes. (1 week ago)
 - [idsaymichelle/LimitLookUp](https://github.com/idsaymichelle/LimitLookUp) - Claude Code &amp; Codex usage limits on iPhone, Apple Watch, Mac and Android. Open source, no server, you build it yourself. (1 week ago)
 
 #### 📫 How to reach me
