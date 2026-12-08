@@ -24,9 +24,9 @@ I'm deeply interested in results and less interested in the exact tools/technolo
 
 #### 👷 What I'm currently working on
 
-- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (1 day ago)
+- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (today)
+- [zph/mup](https://github.com/zph/mup) -  (1 day ago)
 - [zph/tome-cli](https://github.com/zph/tome-cli) -  (3 days ago)
-- [zph/dotfiles](https://github.com/zph/dotfiles) - My dotfiles (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -84,9 +84,9 @@ I'm very fortunate to be happily employed with a few standing offers but if you 
 
 #### 🔨 My recent Pull Requests
 
+- [Reject runtime_config that mongos or mongod would refuse to start with](https://github.com/zph/mup/pull/7) on [zph/mup](https://github.com/zph/mup) (today)
+- [Apply topology runtime_config to rendered MongoDB config files](https://github.com/zph/mup/pull/6) on [zph/mup](https://github.com/zph/mup) (today)
 - [Fix hook wrapper shell injection and completion panics](https://github.com/zph/tome-cli/pull/21) on [zph/tome-cli](https://github.com/zph/tome-cli) (2 days ago)
-- [Harden the Bun kernel and run Deno runbooks on it](https://github.com/zph/cdp-kernel/pull/1) on [zph/cdp-kernel](https://github.com/zph/cdp-kernel) (1 week ago)
-- [Integrate supplemental Orca AIS, timestamps, routes, and metrics](https://github.com/zph/signalk-orca-core/pull/1) on [zph/signalk-orca-core](https://github.com/zph/signalk-orca-core) (3 months ago)
 
 #### 📓 Gists
 
