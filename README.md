@@ -24,9 +24,9 @@ I'm deeply interested in results and less interested in the exact tools/technolo
 
 #### 👷 What I'm currently working on
 
-- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (today)
-- [zph/mup](https://github.com/zph/mup) -  (1 day ago)
-- [zph/tome-cli](https://github.com/zph/tome-cli) -  (3 days ago)
+- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (1 day ago)
+- [zph/mup](https://github.com/zph/mup) -  (2 days ago)
+- [zph/tome-cli](https://github.com/zph/tome-cli) -  (4 days ago)
 
 #### 🌱 My latest projects
 
@@ -84,9 +84,9 @@ I'm very fortunate to be happily employed with a few standing offers but if you 
 
 #### 🔨 My recent Pull Requests
 
-- [Reject runtime_config that mongos or mongod would refuse to start with](https://github.com/zph/mup/pull/7) on [zph/mup](https://github.com/zph/mup) (today)
-- [Apply topology runtime_config to rendered MongoDB config files](https://github.com/zph/mup/pull/6) on [zph/mup](https://github.com/zph/mup) (today)
-- [Fix hook wrapper shell injection and completion panics](https://github.com/zph/tome-cli/pull/21) on [zph/tome-cli](https://github.com/zph/tome-cli) (2 days ago)
+- [Reject runtime_config that mongos or mongod would refuse to start with](https://github.com/zph/mup/pull/7) on [zph/mup](https://github.com/zph/mup) (1 day ago)
+- [Apply topology runtime_config to rendered MongoDB config files](https://github.com/zph/mup/pull/6) on [zph/mup](https://github.com/zph/mup) (1 day ago)
+- [Fix hook wrapper shell injection and completion panics](https://github.com/zph/tome-cli/pull/21) on [zph/tome-cli](https://github.com/zph/tome-cli) (3 days ago)
 
 #### 📓 Gists
 
@@ -96,7 +96,7 @@ I'm very fortunate to be happily employed with a few standing offers but if you 
 
 #### ⭐ Recent Stars
 
-- [sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000](https://github.com/sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000) - DeepSeek V4.1 Flash on 4x RTX PRO 6000 Blackwell: native weights, DSpark, vision, NVMe or locked RAM Engram offload. (4 days ago)
+- [sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000](https://github.com/sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000) - DeepSeek V4.1 Flash on 4x RTX PRO 6000 Blackwell: native weights, DSpark, vision, NVMe or locked RAM Engram offload. (5 days ago)
 - [tlockney/cdp-kernel](https://github.com/tlockney/cdp-kernel) - A Jupyter kernel for TypeScript and JavaScript, extracted from Deno, that runs notebooks on several JavaScript runtimes. (1 week ago)
 - [idsaymichelle/LimitLookUp](https://github.com/idsaymichelle/LimitLookUp) - Claude Code &amp; Codex usage limits on iPhone, Apple Watch, Mac and Android. Open source, no server, you build it yourself. (1 week ago)
 
