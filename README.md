@@ -24,7 +24,7 @@ I'm deeply interested in results and less interested in the exact tools/technolo
 
 #### 👷 What I'm currently working on
 
-- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (4 days ago)
+- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (5 days ago)
 - [zph/mup](https://github.com/zph/mup) -  (1 week ago)
 - [zph/tome-cli](https://github.com/zph/tome-cli) -  (1 week ago)
 
@@ -84,7 +84,7 @@ I'm very fortunate to be happily employed with a few standing offers but if you 
 
 #### 🔨 My recent Pull Requests
 
-- [Keep non-ASCII characters in generated Beancount strings](https://github.com/LaunchPlatform/beanhub-import/pull/32) on [LaunchPlatform/beanhub-import](https://github.com/LaunchPlatform/beanhub-import) (6 days ago)
+- [Keep non-ASCII characters in generated Beancount strings](https://github.com/LaunchPlatform/beanhub-import/pull/32) on [LaunchPlatform/beanhub-import](https://github.com/LaunchPlatform/beanhub-import) (1 week ago)
 - [Reject runtime_config that mongos or mongod would refuse to start with](https://github.com/zph/mup/pull/7) on [zph/mup](https://github.com/zph/mup) (1 week ago)
 - [Apply topology runtime_config to rendered MongoDB config files](https://github.com/zph/mup/pull/6) on [zph/mup](https://github.com/zph/mup) (1 week ago)
 
@@ -96,9 +96,9 @@ I'm very fortunate to be happily employed with a few standing offers but if you 
 
 #### ⭐ Recent Stars
 
-- [sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000](https://github.com/sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000) - DeepSeek V4.1 Flash on 4x RTX PRO 6000 Blackwell: native weights, DSpark, vision, NVMe or locked RAM Engram offload. (1 week ago)
+- [sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000](https://github.com/sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000) - DeepSeek V4.1 Flash on 4x RTX PRO 6000 Blackwell: native weights, DSpark, vision, NVMe or locked RAM Engram offload. (2 weeks ago)
 - [tlockney/cdp-kernel](https://github.com/tlockney/cdp-kernel) - A Jupyter kernel for TypeScript and JavaScript, extracted from Deno, that runs notebooks on several JavaScript runtimes. (2 weeks ago)
-- [idsaymichelle/LimitLookUp](https://github.com/idsaymichelle/LimitLookUp) - Claude Code &amp; Codex usage limits on iPhone, Apple Watch, Mac and Android. Open source, no server, you build it yourself. (2 weeks ago)
+- [idsaymichelle/LimitLookUp](https://github.com/idsaymichelle/LimitLookUp) - Claude Code &amp; Codex usage limits on iPhone, Apple Watch, Mac and Android. Open source, no server, you build it yourself. (3 weeks ago)
 
 #### 📫 How to reach me
 
