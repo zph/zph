@@ -96,9 +96,9 @@ I'm very fortunate to be happily employed with a few standing offers but if you 
 
 #### ⭐ Recent Stars
 
+- [apache/paimon](https://github.com/apache/paimon) - Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations. (today)
+- [oxidecomputer/cockroach](https://github.com/oxidecomputer/cockroach) - CockroachDB 22.1.x long-term maintenance branch (today)
 - [PostHog/hoglake](https://github.com/PostHog/hoglake) - Petabyte-scale open table format, an evolution of Ducklake and Iceberg (1 day ago)
-- [sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000](https://github.com/sybil-solutions/deepseek-v4.1-flash-4x-rtx-pro-6000) - DeepSeek V4.1 Flash on 4x RTX PRO 6000 Blackwell: native weights, DSpark, vision, NVMe or locked RAM Engram offload. (2 weeks ago)
-- [tlockney/cdp-kernel](https://github.com/tlockney/cdp-kernel) - A Jupyter kernel for TypeScript and JavaScript, extracted from Deno, that runs notebooks on several JavaScript runtimes. (3 weeks ago)
 
 #### 📫 How to reach me
 
