@@ -25,7 +25,7 @@ I'm deeply interested in results and less interested in the exact tools/technolo
 #### 👷 What I'm currently working on
 
 - [zph/mup](https://github.com/zph/mup) -  (1 day ago)
-- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (2 days ago)
+- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (3 days ago)
 - [zph/tome-cli](https://github.com/zph/tome-cli) -  (2 weeks ago)
 
 #### 🌱 My latest projects
@@ -96,9 +96,9 @@ I'm very fortunate to be happily employed with a few standing offers but if you 
 
 #### ⭐ Recent Stars
 
-- [apache/paimon](https://github.com/apache/paimon) - Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations. (1 day ago)
-- [oxidecomputer/cockroach](https://github.com/oxidecomputer/cockroach) - CockroachDB 22.1.x long-term maintenance branch (1 day ago)
-- [PostHog/hoglake](https://github.com/PostHog/hoglake) - Petabyte-scale open table format, an evolution of Ducklake and Iceberg (2 days ago)
+- [apache/paimon](https://github.com/apache/paimon) - Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations. (2 days ago)
+- [oxidecomputer/cockroach](https://github.com/oxidecomputer/cockroach) - CockroachDB 22.1.x long-term maintenance branch (2 days ago)
+- [PostHog/hoglake](https://github.com/PostHog/hoglake) - Petabyte-scale open table format, an evolution of Ducklake and Iceberg (3 days ago)
 
 #### 📫 How to reach me
 
