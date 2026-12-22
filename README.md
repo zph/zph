@@ -12,7 +12,7 @@ I'm deeply interested in results and less interested in the exact tools/technolo
 
 #### 📜 My recent blog posts
 
-- [The Perfect Proxy: Technical Specification](https://blog.xargs.io/post/2026-05-26-the-perfect-proxy-technical-specification/) (6 months ago)
+- [The Perfect Proxy: Technical Specification](https://blog.xargs.io/post/2026-05-26-the-perfect-proxy-technical-specification/) (7 months ago)
 - [The Perfect Proxy: The Power of Limits](https://blog.xargs.io/post/2026-05-10-the-perfect-proxy-the-power-of-limits/) (7 months ago)
 - [TiDB Resource Controls: 2 years into Best Practices](https://blog.xargs.io/post/2026-03-12-tidb-resource-controls-2-years-into-best-practices/) (9 months ago)
 - [Field Reference Paths as Transactional Extensions](https://blog.xargs.io/post/2026-03-07-field-reference-paths-as-transactional-extensions/) (9 months ago)
@@ -24,9 +24,9 @@ I'm deeply interested in results and less interested in the exact tools/technolo
 
 #### 👷 What I'm currently working on
 
-- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (today)
-- [zph/mup](https://github.com/zph/mup) -  (1 day ago)
-- [zph/tome-cli](https://github.com/zph/tome-cli) -  (2 weeks ago)
+- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (1 day ago)
+- [zph/mup](https://github.com/zph/mup) -  (2 days ago)
+- [LaunchPlatform/beanhub-import](https://github.com/LaunchPlatform/beanhub-import) - Beanhub-import is a simple, declarative, smart, and easy-to-use library for importing extracted transactions from beanhub-extract. It generates Beancount transactions based on predefined rules. (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -78,15 +78,15 @@ I'm very fortunate to be happily employed with a few standing offers but if you 
 
 #### 🔭 Latest releases I've contributed to
 
-- [LaunchPlatform/beanhub-import](https://github.com/LaunchPlatform/beanhub-import) ([1.4.2](https://github.com/LaunchPlatform/beanhub-import/releases/tag/1.4.2), 1 week ago) - Beanhub-import is a simple, declarative, smart, and easy-to-use library for importing extracted transactions from beanhub-extract. It generates Beancount transactions based on predefined rules.
+- [LaunchPlatform/beanhub-import](https://github.com/LaunchPlatform/beanhub-import) ([1.4.3](https://github.com/LaunchPlatform/beanhub-import/releases/tag/1.4.3), 1 day ago) - Beanhub-import is a simple, declarative, smart, and easy-to-use library for importing extracted transactions from beanhub-extract. It generates Beancount transactions based on predefined rules.
 - [zph/terraform-provider-mongodb](https://github.com/zph/terraform-provider-mongodb) ([v0.5.6](https://github.com/zph/terraform-provider-mongodb/releases/tag/v0.5.6), 1 month ago) - MongoDB Terraform Provider
 - [zph/runbook](https://github.com/zph/runbook) ([1.0.0](https://github.com/zph/runbook/releases/tag/1.0.0), 9 months ago) - 📖 CLI for dynamic runbooks: a structured and auditable approach to creating and executing operational procedures, bridging the gap between simple shell scripts and more complex tooling 💻
 
 #### 🔨 My recent Pull Requests
 
 - [Keep non-ASCII characters in generated Beancount strings](https://github.com/LaunchPlatform/beanhub-import/pull/32) on [LaunchPlatform/beanhub-import](https://github.com/LaunchPlatform/beanhub-import) (1 week ago)
-- [Reject runtime_config that mongos or mongod would refuse to start with](https://github.com/zph/mup/pull/7) on [zph/mup](https://github.com/zph/mup) (1 week ago)
-- [Apply topology runtime_config to rendered MongoDB config files](https://github.com/zph/mup/pull/6) on [zph/mup](https://github.com/zph/mup) (1 week ago)
+- [Reject runtime_config that mongos or mongod would refuse to start with](https://github.com/zph/mup/pull/7) on [zph/mup](https://github.com/zph/mup) (2 weeks ago)
+- [Apply topology runtime_config to rendered MongoDB config files](https://github.com/zph/mup/pull/6) on [zph/mup](https://github.com/zph/mup) (2 weeks ago)
 
 #### 📓 Gists
 
@@ -96,9 +96,9 @@ I'm very fortunate to be happily employed with a few standing offers but if you 
 
 #### ⭐ Recent Stars
 
-- [apache/paimon](https://github.com/apache/paimon) - Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations. (2 days ago)
-- [oxidecomputer/cockroach](https://github.com/oxidecomputer/cockroach) - CockroachDB 22.1.x long-term maintenance branch (2 days ago)
-- [PostHog/hoglake](https://github.com/PostHog/hoglake) - Petabyte-scale open table format, an evolution of Ducklake and Iceberg (3 days ago)
+- [apache/paimon](https://github.com/apache/paimon) - Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations. (3 days ago)
+- [oxidecomputer/cockroach](https://github.com/oxidecomputer/cockroach) - CockroachDB 22.1.x long-term maintenance branch (3 days ago)
+- [PostHog/hoglake](https://github.com/PostHog/hoglake) - Petabyte-scale open table format, an evolution of Ducklake and Iceberg (4 days ago)
 
 #### 📫 How to reach me
 
