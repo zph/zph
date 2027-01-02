@@ -24,7 +24,7 @@ I'm deeply interested in results and less interested in the exact tools/technolo
 
 #### 👷 What I'm currently working on
 
-- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (2 days ago)
+- [zph/hermit-packages](https://github.com/zph/hermit-packages) - hermit package declarations (3 days ago)
 - [zph/mup](https://github.com/zph/mup) -  (1 week ago)
 - [LaunchPlatform/beanhub-import](https://github.com/LaunchPlatform/beanhub-import) - Beanhub-import is a simple, declarative, smart, and easy-to-use library for importing extracted transactions from beanhub-extract. It generates Beancount transactions based on predefined rules. (3 weeks ago)
 
@@ -97,8 +97,8 @@ I'm very fortunate to be happily employed with a few standing offers but if you 
 #### ⭐ Recent Stars
 
 - [Loufe/grmps](https://github.com/Loufe/grmps) - Command-line tool and MCP server for Gramps Web (1 week ago)
-- [apache/paimon](https://github.com/apache/paimon) - Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations. (1 week ago)
-- [oxidecomputer/cockroach](https://github.com/oxidecomputer/cockroach) - CockroachDB 22.1.x long-term maintenance branch (1 week ago)
+- [apache/paimon](https://github.com/apache/paimon) - Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations. (2 weeks ago)
+- [oxidecomputer/cockroach](https://github.com/oxidecomputer/cockroach) - CockroachDB 22.1.x long-term maintenance branch (2 weeks ago)
 
 #### 📫 How to reach me
 
